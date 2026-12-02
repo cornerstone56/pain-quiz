@@ -42,17 +42,6 @@
 
 진행 상황은 저장소의 **Actions** 탭에서 “Deploy to GitHub Pages”가 초록색이 됐는지로 확인합니다.
 
-### 이 변경을 처음 합친 뒤에 한 번만 할 일
-
-지금 Pages는 `main` 브랜치의 파일을 그대로 공개하고 있습니다. 소스로 바꾼 뒤에는 배포 주체를 Actions로 바꿔야 새 사이트가 올라갑니다.
-
-1. 이 풀 리퀘스트를 `main`에 병합합니다.
-2. 저장소 **Settings → Pages → Build and deployment → Source** 를 **GitHub Actions** 로 바꿉니다.
-3. **Actions** 탭에서 “Deploy to GitHub Pages”가 실패해 있으면 **Re-run** 으로 다시 실행합니다. 초록색이 되면 됩니다.
-4. [https://cornerstone56.github.io/pain-quiz/](https://cornerstone56.github.io/pain-quiz/) 를 열어 시작 화면이 보이는지 확인합니다.
-
-병합 직후, Source를 바꾸기 전에는 주소가 잠시 비어 보일 수 있습니다. Source를 GitHub Actions로 바꾼 뒤 워크플로가 성공하면 다시 열립니다. 그 다음부터는 `texts.json`만 고치고 커밋하면 같은 주소가 자동으로 갱신됩니다.
-
 ## 기능 수정을 AI에게 맡기기
 
 버튼 추가, 질문 순서, 화면 구성처럼 글 이외의 변경은 AI에게 저장소 주소와 원하는 내용을 알려 주면 됩니다. 아래처럼 물어보면 됩니다.
